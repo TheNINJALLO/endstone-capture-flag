@@ -20,8 +20,9 @@
 </p>
 
 <p align="center">
-  <a href="#overview">Overview</a> &bull;
-  <a href="#compatibility">Compatibility</a> &bull;
+  <a href="#what-it-does">What it does</a> &bull;
+  <a href="#how-to-use">How to use</a> &bull;
+  <a href="#commands-and-permissions">Commands</a> &bull;
   <a href="#install">Install</a> &bull;
   <a href="https://github.com/TheNINJALLO/endstone-capture-flag/releases">Releases</a>
 </p>
@@ -30,9 +31,31 @@
 
 A complete Capture the Flag plugin for Endstone servers with physical banner flags. This release is aligned with Endstone 0.11.8 and Minecraft Bedrock Dedicated Server 1.26.40, and is distributed as a Python wheel for direct installation in an Endstone server.
 
-## Capabilities
+## What it does
 
--
+- Runs team-based Capture the Flag matches with physical banner flags, team spawns, scoring, and statistics.
+- Protects the match lifecycle with explicit start/stop controls and persistent arena configuration.
+- Provides both a guided setup GUI and direct commands for precise arena placement.
+
+## How to use
+
+1. Run `/ctf` as an operator and configure each team's flag area, spawn, and flag stand.
+2. Use `/ctfstart` after both teams are configured; players then capture the opposing banner and return it to score.
+3. Players can inspect the match with `/ctfstats` or leave their team with `/ctfleaveteam`.
+4. Use `/ctfstop` before changing an active arena.
+
+## Commands and permissions
+
+| Command / usage | What it does | Access |
+|---|---|---|
+| `/ctf` | Open CTF configuration menu (GUI) | `ctf.admin` |
+| `/ctfstart` | Start the CTF game | `ctf.admin` |
+| `/ctfstop` | Stop the CTF game | `ctf.admin` |
+| `/ctfsetflag <team> <x1> <y1> <z1> <x2> <y2> <z2>` | Set flag area for a team | `ctf.admin` |
+| `/ctfsetspawn <team>` | Set spawn point for a team | `ctf.admin` |
+| `/ctfsetflagstand <team>` | Set flag stand location (where banner spawns) | `ctf.admin` |
+| `/ctfstats` | Show CTF game statistics | `ctf.stats` |
+| `/ctfleaveteam` | Leave your current team | `ctf.leaveteam` |
 
 ## Compatibility
 
