@@ -4,16 +4,16 @@ build-backend = "hatchling.build"
 
 [project]
 name = "endstone-capture-flag"
-version = "1.2.3"
+version = "1.2.4"
 description = "A complete Capture the Flag plugin for Endstone servers with physical banner flags"
 authors = [
     {name = "CTF Plugin Developer", email = "dev@example.com"}
 ]
 readme = "README.md"
 license = {text = "MIT"}
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
-    "endstone>=0.11.9,<0.12"
+    "endstone>=0.11.16,<0.12"
 ]
 
 [project.entry-points."endstone"]
